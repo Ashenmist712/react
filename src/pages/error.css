@@ -1,0 +1,144 @@
+.not-found-page {
+  position: relative;
+  display: flex;
+  min-height: 100vh;
+  justify-content: center;
+  overflow: hidden;
+  padding: clamp(3rem, 11vh, 7rem) 1rem 16rem;
+  background: linear-gradient(180deg, #bbcfe1 0%, #d9e7ef 58%, #f6f9fa 100%);
+  color: #5d7399;
+  font-family: "Dosis", "Segoe UI", sans-serif;
+  text-align: center;
+}
+
+.not-found-copy {
+  position: relative;
+  z-index: 3;
+  max-width: 46rem;
+}
+
+.not-found-copy h1 {
+  margin: 0 0 1.5rem;
+  font-size: clamp(1.7rem, 4vw, 2.5rem);
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+.not-found-home-link {
+  color: inherit;
+  font-size: clamp(1rem, 2.5vw, 1.3rem);
+  text-decoration: underline;
+  text-decoration-color: rgba(93, 115, 153, 0.4);
+  text-underline-offset: 0.25em;
+  transition: color 160ms ease, text-decoration-color 160ms ease;
+}
+
+.not-found-home-link:hover,
+.not-found-home-link:focus-visible {
+  color: #dd4040;
+  text-decoration-color: currentColor;
+}
+
+.not-found-snow {
+  position: absolute;
+  z-index: 2;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    radial-gradient(circle, #fff 0 4px, transparent 5px),
+    radial-gradient(circle, #fff 0 6px, transparent 7px),
+    radial-gradient(circle, #fff 0 3px, transparent 4px);
+  background-position: 8% 15%, 78% 30%, 45% 65%;
+  background-size: 190px 220px, 260px 280px, 150px 180px;
+  animation: not-found-snowfall 12s linear infinite;
+}
+
+.not-found-tree {
+  position: absolute;
+  z-index: 0;
+  bottom: 26%;
+  width: clamp(5rem, 13vw, 11rem);
+  height: clamp(15rem, 44vh, 29rem);
+  background: rgba(93, 115, 153, 0.2);
+  filter: blur(0.65rem);
+  clip-path: polygon(50% 0, 100% 100%, 0 100%);
+}
+
+.not-found-tree-left {
+  left: 7%;
+}
+
+.not-found-tree-right {
+  right: 7%;
+  transform: scale(0.82);
+}
+
+.not-found-ground {
+  position: absolute;
+  z-index: 1;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  height: 39%;
+  pointer-events: none;
+}
+
+.not-found-number {
+  position: absolute;
+  right: 0;
+  bottom: 3vh;
+  left: 0;
+  color: #dd4040;
+  font-family: "Segoe UI", sans-serif;
+  font-size: clamp(10rem, 45vw, 27rem);
+  font-weight: 800;
+  letter-spacing: -0.1em;
+  line-height: 0.78;
+  transform: rotate(-4deg);
+}
+
+.not-found-mound {
+  position: absolute;
+  z-index: 1;
+  right: -15%;
+  bottom: -16%;
+  left: -15%;
+  height: 38%;
+  border-radius: 50% 50% 0 0 / 30% 30% 0 0;
+  background: #f6f9fa;
+  box-shadow: 0 -0.5rem 1rem rgba(93, 115, 153, 0.08);
+}
+
+@keyframes not-found-snowfall {
+  to {
+    background-position: 12% 100%, 82% 110%, 42% 105%;
+  }
+}
+
+@media (max-width: 600px) {
+  .not-found-page {
+    padding-bottom: 12rem;
+  }
+
+  .not-found-copy h1 {
+    line-height: 1.35;
+  }
+
+  .not-found-tree-left {
+    left: -3%;
+  }
+
+  .not-found-tree-right {
+    right: -3%;
+  }
+
+  .not-found-ground {
+    height: 32%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .not-found-snow {
+    animation: none;
+  }
+}
