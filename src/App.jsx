@@ -1,5 +1,5 @@
 import './App.css';
-import { BrowserRouter,Routes, Route } from "react-router-dom";
+import { HashRouter,Routes, Route } from "react-router-dom";
 import Home from './pages/HOME';
 import Login from './pages/login';
 import Registro from './pages/registro';
@@ -12,7 +12,7 @@ import RutasPublicas from './routes/RutasPublicas';
 const App = () => {
 
   return (
-    <BrowserRouter>
+    <HashRouter>
       <Routes>
 
         <Route path = '/' element = {<RutasPrivadas><Home/></RutasPrivadas>}/>
@@ -24,7 +24,7 @@ const App = () => {
         <Route path = '*' element = {<Error/>}/>
 
       </Routes>
-      </BrowserRouter>
+      </HashRouter>
   );
 
 };

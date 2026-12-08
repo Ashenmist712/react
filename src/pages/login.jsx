@@ -130,7 +130,7 @@ const Login = ({ iniciarSesion }) => {
             </div>
 
             <div className="col-lg-6 split-image-panel d-none d-lg-block">
-              <img src="/img/login.jpeg" alt="Imagen de inicio de sesión" className="split-image-bg" />
+              <img src={`${import.meta.env.BASE_URL}img/login.jpeg`} alt="Imagen de inicio de sesión" className="split-image-bg" />
             </div>
           </div>
         </div>

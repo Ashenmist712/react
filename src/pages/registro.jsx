@@ -9,7 +9,7 @@ const Registro = () => {
         <div className="glass-card auth-card-registro overflow-hidden w-100">
           <div className="row g-0">
             <div className="col-lg-5 split-image-panel d-none d-lg-block">
-              <img src="/img/registro.jpeg" alt="Imagen de registro" className="split-image-bg" />
+              <img src={`${import.meta.env.BASE_URL}img/registro.jpeg`} alt="Imagen de registro" className="split-image-bg" />
             </div>
 
             <div className="col-lg-7 p-4 p-md-5 d-flex flex-column justify-content-center align-items-center text-center">
